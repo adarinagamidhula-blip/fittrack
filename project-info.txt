@@ -1,0 +1,9 @@
+Project: FitTrack Mobile App
+Team: Development Team Alpha
+Start Date: January 2026
+
+User authentication
+username: "DevStudent[YourRollNumber]"
+email: "student[YourRollNumber]@university.edu"
+
+Workout tracking
