@@ -3,7 +3,7 @@ Team: Development Team Alpha
 Start Date: January 2026
 
 User authentication
-username: "DevStudent[YourRollNumber]"
-email: "student[YourRollNumber]@university.edu"
+username: "DevStudent[123]"
+email: "student[123]@university.edu"
 
 Workout tracking
